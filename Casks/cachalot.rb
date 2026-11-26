@@ -1,6 +1,6 @@
 cask "cachalot" do
-  version "0.1.0"
-  sha256 "6fa38600316d7f66262e09c1609ad717d173392199ac35669a4c65595fc37672"
+  version "0.2.0"
+  sha256 "8f407f957cecf235e5444598b4869ae37e69807e898567b5fde41bcd689215f7"
 
   url "https://github.com/chdominguez/cachalot/releases/download/v#{version}/Cachalot-#{version}.zip"
   name "Cachalot"
